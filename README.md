@@ -8,6 +8,8 @@ tributos) — a partir da **linha digitável** ou do **código de barras**.
 Biblioteca TypeScript + linha de comando, **sem dependências em tempo de execução**, ESM com tipos, funciona
 em Node.js 18+ e no navegador. Já trata o **reinício do fator de vencimento em 22/02/2025**.
 
+<p align="center"><img src="docs/terminal.png" alt="boleto-br rodando no terminal" width="90%"></p>
+
 ## O problema
 
 Todo sistema que recebe boleto digitado ou colado pelo usuário (contas a pagar, conciliação, ERP, app de
